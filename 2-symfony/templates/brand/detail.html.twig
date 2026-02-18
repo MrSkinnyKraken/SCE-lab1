@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Detall de la Marca</title>
+</head>
+<body>
+<h1>Marca: {{ brand.name }}</h1>
+
+<h2>Llista de cotxes disponibles:</h2>
+<ul>
+    {% for car in brand.cars %}
+        <li>
+            Model/Nom: {{ car.name }} - Id: {{ car.id }}
+        </li>
+    {% else %}
+        <li>Aquesta marca encara no té cotxes registrats.</li>
+    {% endfor %}
+</ul>
+</body>
+</html>
