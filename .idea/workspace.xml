@@ -1,62 +1,88 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="05b02306-fe91-4bcf-b089-f7ba87cee2ac" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.editorconfig" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/commandlinetools/Symfony_12_02_2026__18_17.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/commandlinetools/schemas/frameworkDescriptionVersion1.1.4.xsd" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/lab1.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/laravel-idea.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/php.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/bin/console" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/compose.override.yaml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/compose.yaml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/composer.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/composer.lock" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/config/bundles.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/config/packages/cache.yaml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/config/packages/doctrine.yaml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/config/packages/doctrine_migrations.yaml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/config/packages/framework.yaml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/config/packages/routing.yaml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/config/packages/twig.yaml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/config/preload.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/config/reference.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/config/routes.yaml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/config/routes/framework.yaml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/config/services.yaml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/migrations/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/migrations/Version20260212195521.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/public/index.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Controller/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Controller/LuckyController.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Entity/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Entity/User.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Kernel.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Repository/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Repository/UserRepository.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/symfony.lock" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/templates/base.html.twig" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/templates/lucky/number.html.twig" beforeDir="false" />
-    </list>
+    <list default="true" id="05b02306-fe91-4bcf-b089-f7ba87cee2ac" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
-  <component name="ComposerSettings">
+  <component name="ComposerConfigs">
+    <option name="configs">
+      <option value="$PROJECT_DIR$/1-introPHP/composer.json" />
+    </option>
+  </component>
+  <component name="ComposerSettings" synchronizationState="SYNCHRONIZE">
+    <pharConfigPath>$PROJECT_DIR$/2-symfony/composer.json</pharConfigPath>
     <execution />
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="PhpWorkspaceProjectConfiguration" interpreter_name="C:/xampp/php/php.exe" />
-  <component name="ProjectColorInfo"><![CDATA[{
-  "customColor": "",
-  "associatedIndex": 3
-}]]></component>
+  <component name="PhpWorkspaceProjectConfiguration" interpreter_name="C:/xampp/php/php.exe">
+    <include_path>
+      <path value="$PROJECT_DIR$/2-symfony/vendor/doctrine/collections" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/doctrine/dbal" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/doctrine/deprecations" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/doctrine/doctrine-bundle" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/doctrine/doctrine-migrations-bundle" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/doctrine/event-manager" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/doctrine/inflector" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/doctrine/instantiator" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/doctrine/lexer" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/doctrine/migrations" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/doctrine/orm" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/doctrine/persistence" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/doctrine/sql-formatter" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/composer" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/psr/cache" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/psr/container" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/psr/event-dispatcher" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/psr/log" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/twig/extra-bundle" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/twig/twig" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/nikic/php-parser" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/cache" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/cache-contracts" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/config" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/console" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/dependency-injection" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/deprecation-contracts" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/doctrine-bridge" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/dotenv" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/error-handler" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/event-dispatcher" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/event-dispatcher-contracts" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/filesystem" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/finder" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/flex" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/framework-bundle" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/http-foundation" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/http-kernel" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/maker-bundle" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/polyfill-intl-grapheme" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/polyfill-intl-normalizer" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/polyfill-mbstring" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/polyfill-php84" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/polyfill-php85" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/process" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/routing" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/runtime" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/service-contracts" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/stopwatch" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/string" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/translation-contracts" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/twig-bridge" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/twig-bundle" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/var-dumper" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/var-exporter" />
+      <path value="$PROJECT_DIR$/2-symfony/vendor/symfony/yaml" />
+    </include_path>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 3
+}</component>
   <component name="ProjectId" id="39q03oyihVg6S9koI9S8XHP4C9U" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -66,7 +92,10 @@
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "D:/URV/SCE/Labs/lab1",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
@@ -86,7 +115,11 @@
       <option name="presentableId" value="Default" />
       <updated>1771408098555</updated>
       <workItem from="1771408099838" duration="23000" />
+      <workItem from="1771845971547" duration="624000" />
     </task>
     <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
   </component>
 </project>
