@@ -1,0 +1,8 @@
+<h1> El nom del cotxe amb id 1 és: {{ firstCar.name }}</h1>
+
+{% if firstCar.name == 'Toyota' %}
+    <p> El cotxe és un Toyota </p>
+{% else %}
+<p> El cotxe no és un Toyota, és un {{ firstCar.name }} </p>
+{% endif %}
+
