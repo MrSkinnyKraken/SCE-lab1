@@ -21,4 +21,14 @@ class DefaultController extends AbstractController
             ]
         );
     }
+
+    #[Route('/hello/demo/cars', name: 'app_hello_demo')]
+    public function hello_demo_cars(): Response{
+        $cars = $this->carRepository->findAll();
+        return $this->render('/demo/hello_demo_cars.html.twig',
+            ['cars' => $cars,
+            ]
+        );
+    }
+
 }

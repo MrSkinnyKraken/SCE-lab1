@@ -1,0 +1,18 @@
+{% extends 'base.html.twig' %}
+
+{% block javascripts %}
+    <script src="/js/cars.js"></script>
+{%endblock%}
+{% block body %}
+<h1>Llistat de cotxes</h1>
+<ul>
+{% for car in cars %}
+    <li>
+        <p class="car-name {% if car.name == 'Toyota' %}car-special important{% endif %}">
+            {{ car.name }}
+        </p>
+        <p class="car-id"> {{ car.id }} </p>
+    </li>
+{% endfor %}
+</ul>
+{% endblock %}
