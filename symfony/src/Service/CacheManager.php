@@ -16,7 +16,7 @@ class CacheManager
 
     public function get(string $key)
     {
-        $this->logger->info('I used the cache memory for key: ' . $key);
+        dump('Cache get() was called for: ' . $key);
         return $this->cacheAdapter->getItem($key)->get();
     }
 
