@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Car Information</title>
+</head>
+<body>
+<h1>Car Inventory Statistics</h1>
+
+{# Accessing the decoded JSON array keys #}
+<ul>
+    <li><strong>Total Cars:</strong> {{ carsInfo.number_cars }}</li>
+    <li><strong>Toyotas (ID > 2):</strong> {{ carsInfo.number_of_toyota }}</li>
+</ul>
+
+<hr>
+
+<h2>Complete List of Cars</h2>
+<ul>
+    {% for car in cars %}
+        {#
+        Remember our previous fix! We access the specific properties
+        of the Car object to avoid the "Object to string" error.
+        #}
+        <li>Car #{{ car.id }} - {{ car.name }}</li>
+    {% else %}
+        <li>No cars found in the database.</li>
+    {% endfor %}
+</ul>
+
+</body>
+</html>
