@@ -6,7 +6,7 @@
 {% block body %}
 <h1>Llistat de cotxes</h1>
 <ul>
-{% for car in cars %}
+{% for car in allCars %}
     <li>
         <p class="car-name {% if car.name == 'Toyota' %}car-special important{% endif %}">
             {{ car.name }}
@@ -16,3 +16,4 @@
 {% endfor %}
 </ul>
 {% endblock %}
+

@@ -2,6 +2,9 @@
 
 namespace App\Controller;
 
+use App\Repository\BrandRepository;
+use App\Service\CacheManager;
+use Doctrine\ORM\EntityManagerInterface;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\Routing\Attribute\Route;
 use Symfony\Component\HttpFoundation\Response;
@@ -10,23 +13,40 @@ class DefaultController extends AbstractController
 {
     public function __construct(
         private readonly CarRepository $carRepository,
+        private readonly BrandRepository $brandRepository,
+        private readonly CacheManager $cacheManager
     ){
 
     }
-    #[Route('/hello/demo', name: 'app_hello_demo')]
+    #[Route('/hello/demo', name: 'app_hello_demo1')]
     public function hello_demo(): Response{
-        $firstCar = $this->carRepository->find(5);
-        return $this->render('/demo/hello_demo.html.twig',
-            ['firstCar' => $firstCar,
-            ]
-        );
+        $car2 = $this->carRepository->find(2);
+        $car2->setName('SuperToyota');
+        $this->carRepository->save($car2, true);
+
+        $car3 = new \App\Entity\Car();
+        $brand1 = new \App\Entity\Brand();
+        $brand1->setName("KIA");
+        $this->brandRepository->save($brand1, true);
+
+        $car3->setBrand($brand1);
+        $car3->setName('New KIA');
+        $this->carRepository->save($car3, true);
+
+        $filteredCars = $this->carRepository->findCarsWithIdGreater(1);
+        return $this->render('demo/hello_demo.html.twig', ['value' => 1, 'filteredCars' => $filteredCars, ]);
     }
 
     #[Route('/hello/demo/cars', name: 'app_hello_demo')]
     public function hello_demo_cars(): Response{
-        $cars = $this->carRepository->findAll();
+        $allCars = $this->cacheManager->get('all_cars');
+        if (!$allCars) {
+            $allCars = $this->carRepository->findAll();
+            $this->cacheManager->set('all_cars', $allCars);
+        }
+
         return $this->render('/demo/hello_demo_cars.html.twig',
-            ['cars' => $cars,
+            ['allCars' => $allCars,
             ]
         );
     }

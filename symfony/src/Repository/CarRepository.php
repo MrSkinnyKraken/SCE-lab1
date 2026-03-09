@@ -16,28 +16,18 @@ class CarRepository extends ServiceEntityRepository
         parent::__construct($registry, Car::class);
     }
 
-    //    /**
-    //     * @return Car[] Returns an array of Car objects
-    //     */
-    //    public function findByExampleField($value): array
-    //    {
-    //        return $this->createQueryBuilder('c')
-    //            ->andWhere('c.exampleField = :val')
-    //            ->setParameter('val', $value)
-    //            ->orderBy('c.id', 'ASC')
-    //            ->setMaxResults(10)
-    //            ->getQuery()
-    //            ->getResult()
-    //        ;
-    //    }
+    //all repository methods must start with "find..."
+    public function findCarsWithIdGreater(int $value): array{
+        $qb =  $this->createQueryBuilder('c');
+        $query = $qb->where($qb->expr()->gt('c.id', ':value'));
+        $query->setParameter('value', $value);
+        return $query->getQuery()->getResult();
+    }
 
-    //    public function findOneBySomeField($value): ?Car
-    //    {
-    //        return $this->createQueryBuilder('c')
-    //            ->andWhere('c.exampleField = :val')
-    //            ->setParameter('val', $value)
-    //            ->getQuery()
-    //            ->getOneOrNullResult()
-    //        ;
-    //    }
+    public function save(Car $car, bool $flush = false): void{
+        $this->getEntityManager()->persist($car);
+        if ($flush) {
+            $this->getEntityManager()->flush();
+        }
+    }
 }
